@@ -1,0 +1,7 @@
+{
+  "name": "SmartAgenda - Gmail Assistant",
+  "description": "Uma agenda inteligente que utiliza IA para organizar seu dia e extrair compromissos diretamente de seus e-mails simulados.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
